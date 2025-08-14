@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ciudadanía Digital 5: Sodio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <header>
+        <h1><span class="book-icon">🧑‍💻</span> <strong>Ciudadanía Digital Misión 5:Sodio</strong></h1>
+        <div class="header-widgets">
+            <div class="timer-container">
+                <span id="timer">⏱️ 00:00</span>
+                <button id="startStop">Start</button>
+                <button id="reset">Reset</button>
+            </div>
+            <div class="theme-toggle">
+                <i class="fas fa-sun"></i>
+                <label class="switch">
+                    <input type="checkbox" id="theme-toggle-input">
+                    <span class="slider round"></span>
+                </label>
+                <i class="fas fa-moon"></i>
+            </div>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <aside class="activity-list">
+            <h2>Actividades</h2>
+            <ul>
+                <li><a href="#activity-0">👁️</a></li>
+                <li><a href="#activity-1">1</a></li>
+                <li><a href="#activity-2">2</a></li>
+                <li><a href="#activity-3">3</a></li>
+                <li><a href="#activity-4">4</a></li>
+            </ul>
+
+            <div class="sidebar-info">
+                <p>💡 Cada actividad está cuidadosamente diseñada para involucrar a los estudiantes.</p>
+                <p>⏱️ Se proporcionan estimaciones de tiempo para cada actividad para ayudarle a mantener el rumbo.</p>
+            </div>
+        </aside>
+
+        <main class="content">
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+
+            <button id="toggle-dialogues">Mostrar todos los diálogos</button>
+
+            <!-- SECCIÓN "DE UN VISTAZO" (ANTES ACTIVITY-0) -->
+            <div class="activity-card" id="activity-0">
+                <h2><span class="book-icon">📝</span> De un Vistazo: Sesión Gnius</h2>
+                <p class="overview-subtitle">Resumen rápido de objetivos, materiales y preparación para el facilitador.</p>
+                <div class="overview-table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 50%;">Objetivos, Tácticas y Entregable</th>
+                                <th style="width: 50%;">Materiales Específicos y Preparación Previa</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <strong>Objetivos:</strong>
+                                    <ul>
+                                        <li>Diseñar y mantener una presencia digital coherente, estratégica y alineada a sus metas personales y profesionales, reconociendo el impacto de su huella pública total.</li>
+                                        <li>Realizar una auditoría integral de la huella digital pública.</li>
+                                        <li>Asegurar la coherencia de identidad entre redes personales, profesionales y portafolios.</li>
+                                        <li>Aplicar estrategias de actualización, mantenimiento y monitoreo de la presencia digital.</li>
+                                    </ul>
+                                    <strong>Secuencia de Clase:</strong>
+                                    <ul>
+                                        <li><strong class="tactic-highlight">Recuerdo Relámpago</strong></li>
+                                        <li><strong class="tactic-highlight">Conexión Ada</strong></li>
+                                        <li><strong class="tactic-highlight">Challenge Express</strong></li>
+                                        <li><strong class="tactic-highlight">Ticket de Salida/Tweet de Aprendizaje</strong></li>
+                                    </ul>
+                                    <strong>Entregable Clave:</strong>
+                                    <ul>
+                                        <li>Auto-auditoría personal identificando el "Mayor Activo" y el "Mayor Pasivo" de la propia presencia digital.</li>
+                                        <li>Pitch de 60 segundos sobre la marca personal, presentado a un compañero "evaluador".</li>
+                                        <li>"Tweet de Aprendizaje" individual resumiendo una máxima operativa para la gestión de la reputación.</li>
+                                    </ul>
+                                </td>
+                                <td>
+                                    <strong>Materiales Específicos:</strong>
+                                    <ul>
+                                        <li>Proyector o pantalla interactiva.</li>
+                                        <li>Conexión a internet estable.</li>
+                                        <li>Chat de "Ada" activo y funcionando.</li>
+                                        <li>Presentación de diapositivas.</li>
+                                    </ul>
+                                    <strong>Preparación Previa para ESTA Sesión:</strong>
+                                    <ol>
+                                        <li><strong>Revisión de Misión (Interna):</strong>
+                                            <ul>
+                                                <li>Verificar conexión a internet.</li>
+                                                <li>Asegurar disponibilidad y carga de los dispositivos físicos (ej. tabletas, ordenadores).</li>
+                                                <li>Tener la presentación de diapositivas lista y en orden.</li>
+                                                <li>Probar el chat "Ada" para asegurar su operatividad.</li>
+                                            </ul>
+                                        </li>
+                                        <li><strong>Familiarización:</strong> Revisar el flujo de la sesión, los diálogos sugeridos y los tiempos de cada actividad.</li>
+                                    </ol>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <!-- FIN DE LA SECCIÓN "DE UN VISTAZO" -->
+
+            <div class="activity-card" id="activity-1">
+                <h2>⚡ Actividad 1: Recuerdo Relámpago ⏰ 5 minutos</h2>
+                <p>Activar el pensamiento analítico sobre la aplicación práctica de los marcos de la misión anterior.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Recuerdo Relámpago ⏰ 3 minutos</h3>
+                            <p>Revisar diapositiva 2. Recuerdo Relámpago: El Reto del Orden Perdido.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Vamos a empezar reactivando nuestra lógica de auditoría. La misión pasada creamos el 'Protocolo Oxígeno'. En pantalla tienen 3 acciones de ese protocolo, pero en desorden:1. Actualizar tu biografía profesional, 2. Realizar una búsqueda en modo incógnito, 3. Revisar y gestionar etiquetas de fotos. En equipos, reconstruyan la secuencia lógica de una auditoría trimestral efectiva. ¿Qué va primero y por qué?”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Recuerdo Relámpago ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 3. Conexión con la nueva misión.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Exacto. La secuencia lógica es 2 -> 3 -> 1. Primero ves lo que hay (búsqueda), luego gestionas lo que otros publican sobre ti (etiquetas), y finalmente, actualizas tu propia narrativa (bio). Hoy, vamos a someter esa narrativa a la prueba de fuego. Pasamos de ser los diseñadores del protocolo a ser los candidatos bajo el microscopio de un evaluador.”</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-2">
+                <h2>⚡ Actividad 2: Conexión Ada ⏰ 20 minutos</h2>
+                <p>Fomentar una interacción autónoma y reflexiva con la plataforma, siguiendo el protocolo de comunicación.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Conexión Ada ⏰ 1 minutos</h3>
+                            <p>Revisar diapositiva 4. Conexión Ada: Misión Sodio.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Conéctense. Inicien saludando a Ada. Cuando les soliciten qué misión van a desbloquear, la clave es:Misión Sodio. 🔬 Ada los va a poner en el asiento del evaluador. Les presentará perfiles y les pedirá que tomen decisiones de admisión o contratación basadas en la evidencia digital. Su objetivo es internalizar los criterios de un análisis externo.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Conexión Ada ⏰ 19 minutos</h3>
+                            <p>Revisar diapositiva 5. Temporizador 20 min.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-3">
+                <h2>⚡ Actividad 3: Challenge Express ⏰ 10 minutos</h2>
+                <p>Presentar un reto de simulación de alto riesgo para auditar y optimizar la propia marca personal bajo la presión de una evaluación externa.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Challenge Express ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 6. Challenge Express: El Sprint de Optimización - Auditoría de Alto Impacto.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“El escenario: están a una semana de enviar su solicitud para una beca o un programa de verano muy competitivo. Saben que el comité de admisión hará una revisión exhaustiva de su presencia digital pública. Hoy es su última oportunidad para una auditoría y optimización. <br><br>Su misión: realizar un sprint de optimización en parejas. Uno será el 'Candidato' y el otro el 'Evaluador'. Van a someter su marca personal a un escrutinio real y a recibir feedback estratégico para fortalecerla.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Challenge Express ⏰ 4 minutos</h3>
+                            <p>Revisar diapositiva 7. Acción: Auto-Auditoría y Preparación del Pitch.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Trabajo individual por ahora. Tomen 4 minutos para una auto-auditoría rápida de su propia presencia digital (real o la que aspiran a tener). Respondan a estas dos preguntas: <br><br>
+                                 <ol>
+                                    <li>Mi Mayor Activo: ¿Cuál es el elemento (un proyecto, un post, un perfil) que mejor comunica mi propuesta de valor?</li> 
+                                    <li>Mi Mayor Pasivo: ¿Cuál es el punto más débil o la mayor inconsistencia en mi narrativa digital? (Ej: un perfil desactualizado, falta de evidencia de una habilidad que digo tener).</li> 
+                                 </ol>
+                                 <br> Preparen un pitch de 60 segundos para presentar su marca a su 'evaluador'.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 3: Challenge Express ⏰ 4 minutos</h3>
+                            <p>Revisar diapositiva 8. Acción: La Sesión de Evaluación Cruzada.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"“Ahora, en parejas. Ronda 1: El Candidato A presenta su pitch de 60 segundos. El Evaluador B escucha desde el rol de un comité de admisión. Al terminar, el Evaluador B tiene 60 segundos para dar una retroalimentación estratégica, no una opinión. Debe responder: 'Basado en tu pitch, mi mayor certeza sobre ti es [X], pero mi mayor duda es [Y]'. <br>Ronda 2: Inviertan los roles. <br>El objetivo no es ser amables, es ser útil. Identifiquen los puntos ciegos de su compañero.”</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-4">
+                <h2>⚡ Actividad 4: Ticket de Salida/Tweet de Aprendizaje ⏰ 5 minutos</h2>
+                <p>Destilar el aprendizaje en una máxima operativa sobre la gestión continua de la reputación.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Ticket de Salida/Tweet de Aprendizaje ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 10. Ticket de Salida: Máxima Operativa.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Vamos a destilar el aprendizaje de hoy en una máxima operativa. Redacten un tweet que encapsula su nuevo enfoque sobre el mantenimiento de su marca personal.<br> 📣Ejemplo del maestro: Mi marca personal no es una foto estática, es un jardín dinámico. Requiere riego (contenido nuevo), poda (auditoría periódica) y sol (interacción estratégica). #ReputaciónEnMovimiento <br>Ahora ustedes.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Ticket de Salida/Tweet de Aprendizaje ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 11. Puesta en común.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Compartan su máxima con su compañero. Analicen cómo la experiencia de ser evaluado y de evaluar a otro afinó su perspectiva estratégica."</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 3: Ticket de Salida/Tweet de Aprendizaje ⏰ 1 minutos</h3>
+                            <p>Revisar diapositiva 12. Cierre de Misión.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Hoy su marca personal dejó de ser un proyecto con fecha de entrega y se convirtió en una práctica profesional continua. Entendieron que la autoevaluación y el feedback externo no son una amenaza, son su mayor herramienta de crecimiento. Misión completada. ✅"</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
